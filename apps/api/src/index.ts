@@ -415,7 +415,7 @@ export default {
               llmsFull: "https://mcp.waqf.app/llms-full.txt",
               submitMcp: "https://mcp.waqf.dev/#submit",
               repository: "https://github.com/waqftech/waqf-mcp",
-              license: "https://github.com/WaqfTech/waqf-license-draft",
+              license: "https://github.com/WaqfTech/Waqf-license",
             },
             transports: [
               "streamable-http (POST /mcp)",

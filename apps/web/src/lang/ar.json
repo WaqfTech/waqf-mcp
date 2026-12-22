@@ -252,7 +252,7 @@
   "footer": {
     "brand_desc": "وقف رقمي يبني أصولاً تقنية متاحة ويصونها لتبقى منفعتها متصلة.",
     "disclaimer": "إخلاء مسؤولية: المصادر الإسلامية (@IslamicSources) هي بوابة تجميع محايدة. نحن لا نملك ولا ندير ولا نعدّل إجابات المصادر الإسلامية المستقلة؛ وتُنقل النصوص بحرفيتها الأصلية وتُقدّم الخدمة على حالتها دون ضمانات. تسري رخصة وقف على برمجيات البوابة فقط، بينما يحتفظ كل خادم مستقل برخصته الخاصة.",
-    "rights": "© 2026 WAQFTECH.ORG — licensed under <a href=\"https://github.com/WaqfTech/Waqf-license\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"license-link\">رُخصة وَقْف الرَّقْمِيَّة العامَّة - الإصدار الأول (Waqf-DPL-Mulzim 1.0)</a>",
+    "rights": "© 2026 WAQFTECH.ORG — licensed under <a href=\"https://github.com/WaqfTech/Waqf-license\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"license-link\">رُخصة وَقْف الرَّقْمِيَّة العامَّة - الإصدار الأول (WaqfDPL-Khayri-Mulzim 1.0)</a>",
     "made_for": "صُمم بنية الأثر المستمر"
   }
 }

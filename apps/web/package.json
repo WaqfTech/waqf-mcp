@@ -1,6 +1,7 @@
 {
   "name": "@waqf/web",
   "version": "1.0.0",
+  "license": "LicenseRef-WaqfDPL-Khayri-Mulzim-1.0",
   "type": "module",
   "scripts": {
     "dev": "astro dev",

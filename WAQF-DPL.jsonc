@@ -1,0 +1,15 @@
+{
+  "$schema": "https://waqftech.org/schemas/waqf-dpl-1.0.json",
+  "schemaVersion": 1,
+  "licenseLevel": "WaqfDPL-Khayri-Mulzim 1.0",
+  "licensor": "WaqfTech",
+  "effectiveDate": "2026-12-22",
+  "licenseFile": "LICENSE.md",
+  "licenseUrl": "https://waqftech.org/license/1.0",
+  "licenseEvidenceUrl": "https://github.com/WaqfTech/waqf-mcp/blob/main/LICENSE.md",
+  "work": {
+    "name": "Islamic Sources (@IslamicSources) - Waqf MCP Gateway",
+    "repo": "https://github.com/WaqfTech/waqf-mcp",
+    "site": "https://mcp.waqf.dev"
+  }
+}

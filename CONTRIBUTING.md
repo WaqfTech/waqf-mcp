@@ -18,7 +18,7 @@ Before submitting code, please review these core architectural requirements:
    - **Zero Durable Objects** to avoid high lock latencies and memory lease costs.
 3. **Neutral Aggregation & Verbatim Transmission**:
    - The gateway is strictly an aggregator. We **never** author, add to, edit, or alter responses from upstream Islamic sources. All texts (Quranic verses, Hadiths, Tafsir commentaries) are relayed verbatim.
-   - The Waqf Digital Public License, Level 2: Binding Waqf by Attribution (WaqfDPL-Mulzim 1.0) governs the gateway software only; each upstream provider retains its own license.
+   - The Waqf Digital Public License, Level 4: Charitable Binding Waqf by Attribution (WaqfDPL-Khayri-Mulzim 1.0) governs the gateway software only; each upstream provider retains its own license.
 4. **Universal Caching & Non-Blocking Logging**:
    - Caching is stored in Cloudflare D1 SQLite (`mcp_cache`) with SHA-256 keys.
    - All D1 writes for telemetry logs and cache mutations MUST execute inside `ctx.waitUntil()`. Never block or delay client MCP responses.
@@ -81,4 +81,4 @@ To federate a new authentic Islamic MCP server:
 1. **Branch Naming**: Use descriptive prefixes: `feat/...`, `fix/...`, `docs/...`, `perf/...`.
 2. **Quality Gates**: Ensure `aube test` and `aube run typecheck` pass with zero warnings or errors.
 3. **Commit Messages**: Follow Conventional Commits (e.g. `feat(api): ...`, `fix(web): ...`).
-4. **License Agreement**: By submitting a pull request, you agree that your contribution is licensed under the [Waqf Digital Public License, Level 2: Binding Waqf by Attribution (WaqfDPL-Mulzim 1.0)](./LICENSE.md).
+4. **License Agreement**: By submitting a pull request, you agree that your contribution is licensed under the [Waqf Digital Public License, Level 4: Charitable Binding Waqf by Attribution (WaqfDPL-Khayri-Mulzim 1.0)](./LICENSE.md).

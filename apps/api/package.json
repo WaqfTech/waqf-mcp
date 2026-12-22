@@ -1,6 +1,7 @@
 {
   "name": "@waqf/api",
   "version": "1.0.0",
+  "license": "LicenseRef-WaqfDPL-Khayri-Mulzim-1.0",
   "type": "module",
   "main": "./src/index.ts",
   "scripts": {
